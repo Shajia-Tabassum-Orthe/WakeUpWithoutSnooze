@@ -1,0 +1,28 @@
+name: wake_up_without_snooze
+description: WakeUpWithoutSnooz — Gradient UI, no snooze, math dismiss
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_local_notifications: ^19.5.0
+  wakelock_plus: ^1.1.4
+  just_audio: ^0.10.5      # for looping ringtone playback when alarm screen open
+  vibration: ^3.1.5        # for vibration when alarm active
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    -  assets/sounds/alarm.mp3
